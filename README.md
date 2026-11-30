@@ -51,6 +51,8 @@ The objective is to transform raw data into meaningful business insights through
 
 This dashboard provides a consolidated view of overall business performance.
 
+<img width="578" height="320" alt="image" src="https://github.com/user-attachments/assets/783ec92e-2d2b-4d14-acaf-b24624c1247f" />
+
 **Key metrics include:**
 
 - Total Orders
@@ -66,6 +68,9 @@ This dashboard provides a consolidated view of overall business performance.
 ### 2. Delivery Platform Performance
 
 This dashboard compares delivery platforms across key performance indicators.
+
+<img width="574" height="313" alt="image" src="https://github.com/user-attachments/assets/bf03fa21-d29c-4e68-952a-6ba3e2c758d8" />
+
 
 **Key metrics include:**
 
