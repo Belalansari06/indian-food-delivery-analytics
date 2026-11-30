@@ -10,7 +10,7 @@ This project analyses **1 million food delivery records** to explore ordering tr
 
 The objective is to transform raw data into meaningful business insights through data cleaning, SQL-based analysis and interactive Power BI dashboards.
 
-> **Dataset Disclaimer:** This dataset was synthetically generated and may not reflect real-world data. The analysis and findings are intended for educational and portfolio demonstration purposes only.
+> **Dataset Disclaimer:** This dataset was synthetically generated and not reflect real-world data. The analysis and findings are intended for educational and portfolio demonstration purposes only.
 
 ## Problem Statement
 
