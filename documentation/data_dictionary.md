@@ -23,6 +23,7 @@ This document describes the columns used in the Indian Food Delivery Analytics p
 | `gross_order_value_inr` | Gross order value recorded for the order in INR |
 | `platform_net_profit_inr` | Net profit attributed to the platform in INR |
 | `payment_method` | Payment method used for the order |
+| `delivery_time_mins` | Time taken to deliver the order, measured in minutes |
 | `customer_rating` | Rating provided for the order |
 | `is_order_cancelled` | Indicates whether the order was cancelled |
 
